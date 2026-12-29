@@ -1,0 +1,22 @@
+[project]
+name = "ice-breaker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Cyrus", email = "cyrus.rezaei59@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.5.2",
+    "langchain-ollama>=1.2.0",
+    "langchain-tavily>=0.2.18",
+]
+
+[project.scripts]
+ice-breaker = "ice_breaker:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
